@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>20 Motivos pelo Qual Te Amo, Fernanda 💖</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #ff4d6d; /* vermelho romântico */
+            color: #fff;
+            text-align: center;
+            padding: 0;
+            margin: 0;
+        }
+
+        h1 {
+            margin-top: 50px;
+            font-size: 2.5rem;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.3);
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            background: rgba(255, 255, 255, 0.2);
+            margin: 15px 0;
+            padding: 15px 20px;
+            border-radius: 15px;
+            font-size: 1.2rem;
+            position: relative;
+            transition: transform 0.3s;
+        }
+
+        li::before {
+            content: "❤️";
+            position: absolute;
+            left: -35px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.5rem;
+        }
+
+        li:hover {
+            transform: scale(1.05);
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        footer {
+            margin-top: 50px;
+            font-size: 1rem;
+            opacity: 0.8;
+        }
+
+        /* Pequenos corações animados de fundo */
+        .heart {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: #fff;
+            transform: rotate(45deg);
+            animation: float 6s infinite;
+        }
+
+        .heart::after, .heart::before {
+            content: "";
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: #fff;
+            border-radius: 50%;
+        }
+
+        .heart::before {
+            top: -10px;
+            left: 0;
+        }
+
+        .heart::after {
+            left: 10px;
+            top: 0;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0) rotate(45deg); opacity:1;}
+            50% { opacity:0.6;}
+            100% { transform: translateY(-800px) rotate(45deg); opacity:0;}
+        }
+
+    </style>
+</head>
+<body>
+
+    <h1>20 Motivos pelo Qual Te Amo, Fernanda 💖</h1>
+
+    <div class="container">
+        <ul>
+            <li>Te amo pelo seu sorriso que ilumina meu dia.</li>
+            <li>Te amo pelo seu jeito carinhoso e acolhedor.</li>
+            <li>Te amo por sempre me apoiar em tudo.</li>
+            <li>Te amo por ser minha melhor amiga.</li>
+            <li>Te amo pela sua paciência e compreensão.</li>
+            <li>Te amo por cada mensagem que me faz sorrir.</li>
+            <li>Te amo pelo seu olhar que me faz sentir seguro.</li>
+            <li>Te amo pela sua sinceridade e confiança.</li>
+            <li>Te amo por todos os momentos divertidos juntos.</li>
+            <li>Te amo pelo seu carinho sem medidas.</li>
+            <li>Te amo por me fazer querer ser uma pessoa melhor.</li>
+            <li>Te amo pelas suas pequenas loucuras que me encantam.</li>
+            <li>Te amo por cada abraço que me acalma.</li>
+            <li>Te amo por me fazer sentir especial todos os dias.</li>
+            <li>Te amo pelo seu jeito de me fazer rir mesmo nos piores dias.</li>
+            <li>Te amo por acreditar em mim quando eu duvido.</li>
+            <li>Te amo pelo seu coração gigante e generoso.</li>
+            <li>Te amo por fazer da nossa história algo único.</li>
+            <li>Te amo por ser simplesmente você, Fernanda.</li>
+            <li>Te amo por tudo que somos juntos e tudo que ainda vamos ser.</li>
+        </ul>
+    </div>
+
+    <footer>
+        Feito com amor por Paulo 💌
+    </footer>
+
+    <!-- Pequenos corações flutuantes -->
+    <div class="heart" style="left:10%; animation-duration:5s;"></div>
+    <div class="heart" style="left:30%; animation-duration:7s;"></div>
+    <div class="heart" style="left:50%; animation-duration:6s;"></div>
+    <div class="heart" style="left:70%; animation-duration:8s;"></div>
+    <div class="heart" style="left:90%; animation-duration:5.5s;"></div>
+
+</body>
+</html>
